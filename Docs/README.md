@@ -1,11 +1,18 @@
-# 📂 Documentation & Knowledge Base
-Central repository for organized notes, research, and documentation categorized by domain.
+# 📂 Docs
 
-## Structure
-- `Health/`: Personal health tracking, diet, and wellness notes.
-- `Illustration/`: Artistic projects, children's book illustrations, and creative workflows.
-- `Music/`: Musical compositions, practice notes, and theory references.
-- `Thoughts/`: High-level reflections, philosophical inquiries, and strategic thinking.
+직접 쓰거나 AI 에이전트가 정리한 공개 문서를 모읍니다. 이 폴더는 `spaces/`와 함께 Android 앱에서 읽습니다.
 
-## Usage
-Used for long-term storage and archival of finalized knowledge assets.
+## 폴더
+
+- `Health/`: 건강, 식단, 운동 기록
+- `Illustration/`: 그림 연습, 어린이책 일러스트 자료
+- `Music/`: 음악 감상, 연습, 이론
+- `Thoughts/`: 생각 정리와 깊이 있는 탐구
+- `Setup/`: 이 PKM의 설치와 사용 방법
+
+## 문서를 추가할 때
+
+- 에이전트에게 "정리해서 `Docs/Music`에 저장해줘"처럼 폴더를 지정합니다.
+- 파일명과 형식은 [AGENTS.md](../AGENTS.md)의 규칙을 따릅니다.
+- 앱에는 다시 빌드해야 반영됩니다. [PKM 설정 가이드](./Setup/PKM_Setup_Guide.md)를 참고하세요.
+- 여기에 저장한 내용은 공개됩니다. 개인정보와 키는 넣지 않습니다.

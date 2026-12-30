@@ -4,7 +4,7 @@ tags: []
 description: Notes, Codes, and the Search for Peace
 thumbnail: ./Attachments/thumb.jpg
 prompt:
-homepage: ./app/index.html?nav=true
+homepage:
 ---
 
 # 🧠 Mickey's Personal Brain
@@ -16,10 +16,10 @@ homepage: ./app/index.html?nav=true
 
 ---
 
-## 🍳 [[app/index.html|Mickey's Kitchen (Web Homepage)]]
+## 🍳 [[html-skill/legacy_homepage/index.html|Mickey's Kitchen (이전 Gobi 홈페이지)]]
 Digital Brain Recipe Style Gobi SDK Homepage.
-- **English Version**: [[app/index_en.html]]
-- **한국어 버전**: [[app/index_ko.html]]
+- **English Version**: [[html-skill/legacy_homepage/index_en.html]]
+- **한국어 버전**: [[html-skill/legacy_homepage/index_ko.html]]
 
 ---
 

@@ -20,3 +20,10 @@ references/
 # OS Specific
 Thumbs.db
 Desktop.ini
+
+# Secrets & generated files
+.env
+__pycache__/
+
+# Viewer build output
+app/dist/
