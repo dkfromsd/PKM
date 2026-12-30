@@ -27,3 +27,15 @@ __pycache__/
 
 # Viewer build output
 app/dist/
+
+# Local data, logs, caches
+*.pyc
+*.db
+*.log
+node_modules/
+Untitled*.canvas
+Untitled*.base
+
+# Signing keys (never publish)
+*.jks
+*.keystore

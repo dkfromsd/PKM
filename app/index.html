@@ -248,7 +248,7 @@
 </div>
 
 <script>
-    const categories = ['Stock', 'StockBot', 'Music', 'Health', 'Illustration', 'Thoughts', 'Study'];
+    const categories = ['Stock', 'Docs/Music', 'Docs/Music/Bosa Nova - 특집', 'Docs/Health', 'Docs/Illustration', 'Docs/Thoughts', 'Docs/Setup', 'spaces', 'Study'];
     const logs = [];
     let vaultSlug = 'mickeyfromsd';
     let currentLang = 'ko';
@@ -412,7 +412,7 @@
                 if (recipes.length > 0) {
                     const btn = document.createElement('button');
                     btn.className = 'nav-link';
-                    btn.innerText = cat;
+                    btn.innerText = cat.split('/').pop();
                     btn.onclick = () => {
                         const target = document.getElementById(`section-${cat}`);
                         if (target) target.scrollIntoView({behavior: 'smooth'});
@@ -421,7 +421,7 @@
 
                     const sec = document.createElement('section');
                     sec.id = `section-${cat}`;
-                    sec.innerHTML = `<h2 class="section-title">${cat}</h2>`;
+                    sec.innerHTML = `<h2 class="section-title">${cat.split('/').pop()}</h2>`;
                     const grid = document.createElement('div');
                     grid.className = 'recipe-grid';
 

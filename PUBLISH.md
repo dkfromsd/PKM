@@ -4,7 +4,7 @@ tags: []
 description: Notes, Codes, and the Search for Peace
 thumbnail: ./Attachments/thumb.jpg
 prompt:
-homepage:
+homepage: ./app/index.html?nav=true
 ---
 
 # 🧠 Mickey's Personal Brain
@@ -16,10 +16,18 @@ homepage:
 
 ---
 
-## 🍳 [[html-skill/legacy_homepage/index.html|Mickey's Kitchen (이전 Gobi 홈페이지)]]
+## 🍳 [[app/index.html|Mickey's Kitchen (Web Homepage)]]
 Digital Brain Recipe Style Gobi SDK Homepage.
-- **English Version**: [[html-skill/legacy_homepage/index_en.html]]
-- **한국어 버전**: [[html-skill/legacy_homepage/index_ko.html]]
+- **English Version**: [[app/index_en.html]]
+- **한국어 버전**: [[app/index_ko.html]]
+
+---
+
+## 📱 [[app/README|Viewer App]]
+`Docs/`와 `spaces/`를 읽는 Android 앱과 정적 뷰어입니다. 폴더 구조와 작업 흐름은 [[README]]를 참고하세요.
+
+- [[Docs/Setup/PKM_Setup_Guide|PKM 설정 가이드]]
+- [[spaces/README|Spaces (Muse 작업 공간)]]
 
 ---
 
@@ -60,4 +68,4 @@ Exercise routines, nutrition, and wellness.
 - **StockBot Sync**: Scheduled (24h)
 - **GitHub PKM Sync**: Active
 
-_Last updated: 2026-05-01_
+_Last updated: 2026-12-30_

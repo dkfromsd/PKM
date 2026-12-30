@@ -12,3 +12,6 @@ Untitled.base
 .DS_Store
 node_modules/
 dist/
+
+# Android project is not part of the Gobi homepage
+app/android/

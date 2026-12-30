@@ -2,6 +2,8 @@
 
 `Docs/`와 `spaces/`의 Markdown을 읽기 전용으로 보여주는 정적 뷰어입니다. 최종 형태는 Android WebView 앱입니다.
 
+`index.html`, `index_en.html`, `index_ko.html`, `style.css`는 Gobi에서 보는 홈페이지이고, 뷰어와는 별개입니다.
+
 ## 실행
 
 ```bash
