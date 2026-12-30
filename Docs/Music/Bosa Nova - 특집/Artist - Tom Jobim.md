@@ -96,6 +96,29 @@
 - 🎧 YouTube: [Elis & Tom](https://www.youtube.com/results?search_query=Aguas+de+Marco+Elis+Regina+Tom+Jobim) · [Jobim 영어 버전](https://www.youtube.com/results?search_query=Waters+of+March+Jobim+English)
 - 📝 가사: [포르투갈어 (Letras)](https://www.letras.mus.br/?q=%C3%81guas%20de%20Mar%C3%A7o%20Tom%20Jobim) · [영어 (Genius)](https://genius.com/search?q=Waters%20of%20March%20Jobim)
 - 💡 수업 포인트: "나무 막대, 돌, 길의 끝…" 명사를 끝없이 나열하는 가사. 남반구의 3월은 여름의 끝, 장마철이라는 점을 함께 설명하면 좋습니다. 영어 가사도 조빔이 직접 썼습니다.
+브라질(남반구)의 3월은 **여름이 끝나고 가을이 시작되는 시기**로, 이 무렵 몰아치는 폭우는 여름의 끝을 알리는 동시에 대지를 씻어내고 새로운 생명을 준비하는 역할을 합니다.
+
+작곡가 안토니오 카를로스 조빔은 인생에서 흔히 볼 수 있는 일상적인 사물과 자연의 파편들을 엮어 가사를 구성했습니다.
+
+1. 시대상 
+음악가들의 저항과 조빔의 태도 차이. 1970년대 브라질 군사 독재 시절, 시쿠 부아르키(Chico Buarque)나 카에타누 벨로주(Caetano Veloso) 같은 아티스트들은 검열을 피해 은유적인 가사로 독재 정권을 신랄하게 비판하는 '저항 음악(Protest Song)'을 많이 발표했습니다.
+반면, 보사노바의 거장인 **조빔은 정치적 투쟁보다는 자연, 일상, 인간의 내면을 다루는 순수 예술적 성향**이 강한 인물이었습니다. 그가 겪던 슬럼프 역시 정권의 직접적인 탄압보다는, "왜 독재 정권에 강하게 저항하는 음악을 만들지 않느냐"는 젊은 좌파 음악인들의 비판과 압박에서 온 정신적 피로감이 컸던 것으로 알려져 있습니다.
+
+☀️ 핵심 가사와 상징적 의미
+
+| 가사 구절 (포르투갈어 / 영어)                                                        | 주요 상징과 의미                                                      |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| **나무, 돌, 길의 끝**  <br>_(É pau, é pedra, é o fim do caminho)_               | **인생의 장애물과 종착지**  <br>삶을 살아가며 마주치는 고난과 결말을 상징합니다.              |
+| **그루터기, 유리 조각, 칼, 태양**  <br>_(É um resto de toco, é um pouco de sozinho)_ | **일상의 파편과 고독**  <br>주변에 널린 사소한 흔적들과 인간이 느끼는 근원적인 외로움을 묘사합니다.   |
+| **3월의 비, 여름의 끝**  <br>_(São as águas de março fechando o verão)_          | **흘러가는 시간과 마감**  <br>한 시절(여름)이 끝나고 모든 것이 씻겨 내려가는 자연의 섭리를 뜻합니다. |
+| **마음속의 희망의 약속**  <br>_(É a promessa de vida no teu coração)_              | **새로운 시작과 재생**  <br>비가 내린 후 다시 피어날 생명처럼, 절망 뒤에 찾아올 희망을 약속합니다.  |
+- 별장 부지를 공사하면서 흩어져 있던 나무토막, 돌멩이, 유리 조각 같은 '일상의 파편'들을 바라보았습니다.
+- 정신적으로 지쳐 있던 차에 세차게 쏟아지는 '3월의 비'를 보며, 이 빗물이 삶의 찌꺼기와 괴로움을 모두 씻어내고 새로운 생명(봄/가을의 재생)을 데려올 것이라는 위안을 얻고 쓴 곡입니다.
+
+- 그럼에도 불구하고 대중이 읽어낸 은유
+
+작곡가의 의도와 별개로, **당시 브라질 대중과 지식인들은 이 곡에서 시대적인 위로**를 받았습니다.  
+독재 정권의 혹독한 탄압 속에서 신음하던 브라질 사람들에게 가사 속 **"길의 끝(fim do caminho)", "고독(sozinho)", "칼(facão)", "총(it's a gun)"** 같은 단어들은 독재가 가져온 절망적인 현실로 읽히기에 충분했습니다. 무엇보다 마지막 구절인 **"너의 마음속에 있는 삶의 약속(É a promessa de vida no teu coração)"**은 군사 독재라는 어두운 겨울(혹은 여름의 끝)이 지나가면 반드시 민주주의와 자유라는 새로운 계절이 찾아올 것이라는 **희망의 메시지**로 치환되어 큰 사랑을 받게 되었습니다
 
 ### 6. Samba de Uma Nota Só (One Note Samba)
 
@@ -130,7 +153,23 @@
 - 📝 가사: [포르투갈어 (Letras)](https://www.letras.mus.br/?q=Medita%C3%A7%C3%A3o%20Tom%20Jobim) · [영어 (Genius)](https://genius.com/search?q=Meditation%20Jobim)
 
 **Andrea Motis**  -  Andrea Motis (Vocal and Trumpet ) & Joan Chamorro quintet + Scott Hamilton
+
 https://www.youtube.com/watch?v=mN5iLTA_tkA&list=RDmN5iLTA_tkA&start_radio=1
+
+In my loneliness, when you're gone  
+and I'm all by myself and I need your caress  
+I just think of you, and the thought of you holding me near  
+Makes my loneliness soon disappear.  
+Though you're far away,  
+I have only to close my eyes and you are back to stay  
+I just close my eyes and the sadness that missing you brings  
+Soon is gone and this heart of mine sings
+
+Yes I love you so,  
+And that for me is all I need to know  
+I will wait for you till the sun falls from out of the sky, for what else can I do  
+I will wait for you,  
+Meditating how sweet life will be when you come back to me
 
 **Charlie Byrd**  -
 **찰리 버드(Charlie Byrd, 1925~1999)**는 ==미국의 전설적인 **재즈 기타리스트**==로, 미국 음악계에 브라질의 **보사노바(Bossa Nova) 열풍을 일으킨 주역**입니다. [[1](https://en.wikipedia.org/wiki/Charlie_Byrd), [2](https://m.blog.naver.com/hubtone/220877683373)]
@@ -242,3 +281,66 @@ https://www.youtube.com/watch?v=mN5iLTA_tkA&list=RDmN5iLTA_tkA&start_radio=1
 |화성|비교적 전통적인 진행 / 재즈와 인상주의의 확장 화음 (9th, 11th, 13th)
 |정서|비극, 실연, 밤의 고독 / "사랑, 미소, 꽃(O Amor, o Sorriso e a Flor)", 일상의 가벼운 우수
 |공간|나이트클럽 무대 / 아파트 거실, 해변
+
+---
+#### 하나 더. 
+### 1. 단어의 어원: '칸상(Canção)'과 '칸초네(Canzone)'
+
+결론부터 말씀드리면, 포르투갈어의 칸상(Canção)과 이탈리아어의 칸초ne(Canzone)는 **어원적으로 동일한 단어**(영어로 'Song', 즉 '노래/가곡')입니다.
+
+- 라틴어 _Cantio_(노래)에서 유래하여:
+    
+    - 이탈리아어 ➔ **Canzone (칸초ne)**
+        
+    - 포르투갈어 ➔ **Canção (칸상)**
+        
+    - 스페인어 ➔ **Canción (칸시온)**
+        
+
+따라서 삼바-칸상(Samba-canção)을 직역하면 "노래 스타일의 삼바(Song-samba)"라는 뜻이 됩니다.
+
+### 2. '삼바-칸상(Samba-canção)'이란 무엇인가?
+
+1930~1950년대 브라질에서 유행한 삼바의 서브 장르로, **보사노바가 탄생하기 바로 전 단계의 핵심 다교 역할**을 한 음악입니다.
+
+- **리듬의 변화:** 기존의 빠르고 신나는 축제용 삼바(Samba de Batucada)와 달리, 템포를 늦추고 감상용으로 매끄럽게 만들었습니다.
+    
+- **주제와 정서:** 이별, 배신, 비가 오는 밤, 술집에서의 외로움, 닿지 않는 사랑 등 **지극히 감정적이고 멜랑콜리한 주제**를 다뤘습니다. 이 때문에 당대에는 *"슬럼프 음악(Música de cotovelo)"*이라 불리기도 했습니다.
+    
+- **사운드:** 현악 오케스트라, 피아노, 섹소폰 등이 더해져 팝 발라드나 유럽 라틴 음악에 가까운 고소공포증 없는 서정성을 띱니다.
+    
+
+### 3. 삼바-칸상과 칸초네 / 볼레로의 영향 관계
+
+20세기 중반 라디오 방송이 보급되면서, 브라질 음악계는 외부의 서양 음악들에 큰 영향을 받았습니다.
+
+1. **유럽과 남미 발라드의 유입**
+    
+    - 당시 브라질 라디오에서는 이탈리아의 **칸초네(Canzone)**, 쿠바/멕시코의 **볼레로(Bolero)**, 프랑스의 **샹송(Chanson)** 등 감수성이 풍부하고 드라마틱한 '노래(Song)' 형태의 음악들이 폭발적인 인기를 끌었습니다.
+        
+2. **삼바와의 결합**
+    
+    - 브라질 뮤지션들은 자신들의 뿌리인 **삼바 리듬** 위에 유럽·라틴식의 낭만적이고 슬픈 멜로디와 화성(칸초네/볼레로/샹송 스타일)을 얹기 시작했습니다.
+        
+    - 이렇게 탄생한 것이 바로 **삼바-칸상**입니다. (즉, '삼바'와 '칸초네/샹송 같은 서정적 발라드'의 융합입니다.)
+        
+
+### 4. 삼바-칸상 ➔ 보사노바(Bossa Nova)로의 진화
+
+삼바-칸상은 감미롭고 아름다웠지만, 1950년대 후반으로 갈수록 **너무 신파조로 신음하거나 신파극처럼 지나치게 드라마틱해진다**는 지적을 받기도 했습니다.
+
+이때 나타난 젊은 음악가들(안토니오 카를로스 조빔, 주앙 질베르투 등)이 삼바-칸상을 계승하고 발전시킨 것이 바로 **보사노바**입니다.
+
+|**구분**|**삼바-칸상 (Samba-canção)**|**보사노바 (Bossa Nova)**|
+|---|---|---|
+|**감정 표현**|드라마틱함, 신파적 슬픔, 큰 보컬 성량|절제됨, 소곤거리는 보컬, 쿨(Cool)함|
+|**화성/연주**|오케스트라, 이탈리아 칸초네 스타일의 유려함|미국 쿨 재즈(Jazz)의 세련된 텐션 코드|
+|**리듬**|느리고 슬픈 삼바 비트|주앙 질베르투 특유의 쪼개지는 기타 리듬|
+
+### 요약
+
+- **삼바-칸상**의 '칸상(Canção)'은 이탈리아의 '칸초네(Canzone)'와 같은 뜻('노래')입니다.
+    
+- 삼바-칸상은 **삼바의 리듬**에 **칸초네·볼레로 같은 감성적인 유럽/남미식 발라드 멜로디**가 합쳐져 만들어진 장르입니다.
+    
+- 그리고 이 삼바-칸상의 '슬프고 서정적인 정서'에 미국 재즈의 화음과 세련된 절제미를 더해 완성된 것이 바로 **보사노바**입니다.

@@ -109,3 +109,24 @@
 
 ---
 
+**Ooh, ariá rayô, obá, obá, obá**
+
+(우, 아리아 레이오, 오바, 오바, 오바)
+
+**Mas que nada**
+
+(마스 케 나다)
+
+_어림없지 / 말도 안 돼_
+
+**Sai da minha frente que eu quero passar**
+
+(사이 다 미냐 프렌치 케 에우 케루 파사르)
+
+_내 앞에서 비켜요, 난 지나가고 싶으니까_
+
+**Pois o samba está animado, o que eu quero é sambar**
+
+(포이스 오 삼바 에스타 아니마두, 오 케 에우 케루 에 삼바르)
+
+_삼바 열기가 달아올랐으니, 내가 원하는 건 삼바를 추는 것뿐_
